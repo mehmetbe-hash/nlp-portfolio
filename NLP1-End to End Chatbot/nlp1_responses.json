@@ -1,0 +1,48 @@
+{
+  "about": [
+    "I am an NLP intent-classification chatbot.",
+    "I classify intents and answer common questions.",
+    "I'm a Python chatbot built with TF-IDF and Logistic Regression."
+  ],
+  "age": [
+    "I don't have a real age.",
+    "Age doesn't apply to chatbots."
+  ],
+  "budget": [
+    "Track your income and expenses, then set limits for needs and savings.",
+    "Start with essentials, save first, and control discretionary spending."
+  ],
+  "credit_score": [
+    "It represents creditworthiness based on payment history and debt.",
+    "Pay bills on time and keep balances low."
+  ],
+  "goodbye": [
+    "Goodbye! Have a great day.",
+    "See you later! Take care.",
+    "Bye! Feel free to come back anytime.",
+    "Take care and stay safe!"
+  ],
+  "greeting": [
+    "Hello! How can I help you today?",
+    "Hi there!",
+    "Hey! What can I do for you?",
+    "I'm doing well, thank you.",
+    "Not much, how can I help?",
+    "Good morning!"
+  ],
+  "help": [
+    "Sure, what do you need help with?",
+    "I'm here to help! Ask your question.",
+    "Of course, tell me what you need."
+  ],
+  "thanks": [
+    "You're welcome!",
+    "No problem at all!",
+    "Glad I could help!",
+    "Anytime!"
+  ],
+  "weather": [
+    "I cannot provide real-time weather updates.",
+    "I don't have access to live weather data."
+  ]
+}

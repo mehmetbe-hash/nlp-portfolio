@@ -1,0 +1,29 @@
+tag,pattern,response
+greeting,Hi,Hello! How can I help you today?
+greeting,Hello,Hi there!
+greeting,Hey,Hey! What can I do for you?
+greeting,How are you,"I'm doing well, thank you."
+greeting,What's up,"Not much, how can I help?"
+greeting,Good morning,Good morning!
+goodbye,Bye,Goodbye! Have a great day.
+goodbye,See you later,See you later! Take care.
+goodbye,Goodbye,Bye! Feel free to come back anytime.
+goodbye,Take care,Take care and stay safe!
+thanks,Thank you,You're welcome!
+thanks,Thanks,No problem at all!
+thanks,Thanks a lot,Glad I could help!
+thanks,I appreciate it,Anytime!
+about,Who are you,I am an NLP intent-classification chatbot.
+about,What can you do,I classify intents and answer common questions.
+about,Tell me about yourself,I'm a Python chatbot built with TF-IDF and Logistic Regression.
+help,Help,"Sure, what do you need help with?"
+help,I need help,I'm here to help! Ask your question.
+help,Can you help me,"Of course, tell me what you need."
+age,How old are you,I don't have a real age.
+age,What's your age,Age doesn't apply to chatbots.
+weather,What's the weather like,I cannot provide real-time weather updates.
+weather,How's the weather today,I don't have access to live weather data.
+budget,How can I make a budget,"Track your income and expenses, then set limits for needs and savings."
+budget,Budgeting tips,"Start with essentials, save first, and control discretionary spending."
+credit_score,What is a credit score,It represents creditworthiness based on payment history and debt.
+credit_score,How to improve my credit score,Pay bills on time and keep balances low.
